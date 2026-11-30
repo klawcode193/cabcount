@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-27",
-  "last_checked": "2026-11-30T15:24:32.033Z",
-  "last_checked_pt": "Nov 30, 2026, 7:24 AM PT",
-  "numbers_last_changed": "2026-11-27",
+  "updated": "2026-11-30",
+  "last_checked": "2026-11-30T16:50:49.725Z",
+  "last_checked_pt": "Nov 30, 2026, 8:50 AM PT",
+  "numbers_last_changed": "2026-11-30",
   "statuses": {
     "live_unsupervised": {
       "label": "Live – no monitor",
@@ -26,7 +26,7 @@
     }
   },
   "summary": {
-    "updated": "2026-11-27",
+    "updated": "2026-11-30",
     "cities_live": 9,
     "service_sq_mi": 2469,
     "cybercabs_registered": 1107,
@@ -356,13 +356,15 @@
       "hours": null,
       "permit_date": null,
       "permitted_vehicles": null,
-      "notes": "Unsupervised rides from day one. Oct 30, 2026: Tesla's @robotaxi account said operating hours are now 6am to 2am, without naming cities, so check the app for this area (via Not a Tesla App). Nov 16, 2026: Tesla's Robotaxi account announced 'Now serving more of Miami'; Robotaxi Tracker measures +28 sq mi to 59 sq mi (+92.4%), a tracker calculation, not a Tesla figure (via TeslaNorth).",
+      "notes": "Unsupervised rides from day one. Oct 30, 2026: Tesla's @robotaxi account said operating hours are now 6am to 2am, without naming cities, so check the app for this area (via Not a Tesla App). Nov 16, 2026: Tesla's Robotaxi account announced 'Now serving more of Miami'; Robotaxi Tracker measures +28 sq mi to 59 sq mi (+92.4%), a tracker calculation, not a Tesla figure (via TeslaNorth). Nov 28, 2026: three truckloads of Robotaxi-decaled Cybercabs were photographed in River Ranch, Florida (photos by @greggertruck, via TeslaNorth and Drive Tesla Canada); destination not confirmed, and Tesla hasn't announced Cybercab rides in Florida (its support page still lists Cybercab in parts of Austin and Dallas only).",
       "sources": [
         "https://www.tesla.com/robotaxi",
         "https://www.thechargeport.com/robotaxi-tracker",
         "https://www.notateslaapp.com/news/4632/tesla-expands-robotaxi-geofences-in-dallas-and-austin",
         "https://www.notateslaapp.com/news/4920/tesla-extends-robotaxi-hours-to-2-am-adds-new-calm-mode-that-hides-fsd-visuals",
-        "https://teslanorth.com/2026/11/16/tesla-miami-robotaxi-service-area-nearly-doubles/"
+        "https://teslanorth.com/2026/11/16/tesla-miami-robotaxi-service-area-nearly-doubles/",
+        "https://teslanorth.com/2026/11/28/tesla-cybercab-truckloads-florida-river-ranch/",
+        "https://driveteslacanada.ca/news/tesla-cybercabs-spotted-on-trucks-in-florida/"
       ],
       "has_page": true
     },
