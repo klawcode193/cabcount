@@ -244,7 +244,7 @@
       "cybercab": false,
       "service_area_sq_mi": 59,
       "service_area_as_of": "2026-11-16",
-      "notes": "Unsupervised rides from day one. Oct 30, 2026: Tesla's @robotaxi account said operating hours are now 6am to 2am, without naming cities, so check the app for this area (via Not a Tesla App). Nov 16, 2026: Tesla's Robotaxi account announced 'Now serving more of Miami'; Robotaxi Tracker measures +28 sq mi to 59 sq mi (+92.4%), a tracker calculation, not a Tesla figure (via TeslaNorth). Nov 28, 2026: three truckloads of Robotaxi-decaled Cybercabs were photographed in River Ranch, Florida (photos by @greggertruck, via TeslaNorth and Drive Tesla Canada); destination not confirmed, and Tesla hasn't announced Cybercab rides in Florida (its support page still lists Cybercab in parts of Austin and Dallas only).",
+      "notes": "Unsupervised rides from day one. Oct 30, 2026: Tesla's @robotaxi account said operating hours are now 6am to 2am, without naming cities, so check the app for this area (via Not a Tesla App). Nov 16, 2026: Tesla's Robotaxi account announced 'Now serving more of Miami'; Robotaxi Tracker measures +28 sq mi to 59 sq mi (+92.4%), a tracker calculation, not a Tesla figure (via TeslaNorth). Nov 28, 2026: three truckloads of Robotaxi-decaled Cybercabs were photographed in River Ranch, Florida (photos by @greggertruck, via TeslaNorth and Drive Tesla Canada); destination not confirmed, and Tesla hasn't announced Cybercab rides in Florida (its support page still lists Cybercab in parts of Austin and Dallas only). Dec 1-2, 2026: Tesla's @robotaxi account teased 'Cybercab Miami 12/10' (Dec 10), which would be the first Cybercab city outside Texas; Tesla has not published details, rides not yet live (Teslarati Dec 1, TeslaNorth Dec 1).",
       "sources": [
         "https://www.tesla.com/robotaxi",
         "https://www.thechargeport.com/robotaxi-tracker",
@@ -252,7 +252,9 @@
         "https://www.notateslaapp.com/news/4920/tesla-extends-robotaxi-hours-to-2-am-adds-new-calm-mode-that-hides-fsd-visuals",
         "https://teslanorth.com/2026/11/16/tesla-miami-robotaxi-service-area-nearly-doubles/",
         "https://teslanorth.com/2026/11/28/tesla-cybercab-truckloads-florida-river-ranch/",
-        "https://driveteslacanada.ca/news/tesla-cybercabs-spotted-on-trucks-in-florida/"
+        "https://driveteslacanada.ca/news/tesla-cybercabs-spotted-on-trucks-in-florida/",
+        "https://www.teslarati.com/welcome-to-vice-city-tesla-cybercab-gets-a-miami-launch-date/",
+        "https://teslanorth.com/2026/12/01/tesla-teases-december-10-for-cybercab-in-miami/"
       ]
     },
     {
