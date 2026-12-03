@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-30",
-  "last_checked": "2026-12-02T15:22:00.033Z",
-  "last_checked_pt": "Dec 2, 2026, 7:22 AM PT",
-  "numbers_last_changed": "2026-11-30",
+  "updated": "2026-12-03",
+  "last_checked": "2026-12-03T15:18:53.941Z",
+  "last_checked_pt": "Dec 3, 2026, 7:18 AM PT",
+  "numbers_last_changed": "2026-12-03",
   "basis": "Texas DMV registrations (not confirmed active vehicles)",
   "sources": [
     "https://www.thechargeport.com/robotaxi-tracker",
@@ -158,6 +158,13 @@
       "model_y": 734,
       "cybercab": 1107,
       "note": "Texas DMV registry via tesladan.me (https://www.tesladan.me/2026/11/tesla-cybercabs-cross-1000-1107-of-1841.html), citing FSD Database / Whole Mars Catalog: 1,107 Cybercab + 734 Model Y = 1,841 as of Nov 26; record +285 Cybercabs vs 822, first time over 1,000."
+    },
+    {
+      "date": "2026-12-03",
+      "total": 1958,
+      "model_y": 734,
+      "cybercab": 1224,
+      "note": "Texas DMV registry via FSD Database (https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc&service=all, checked Dec 3, 2026): 1,958 registered VINs = 734 Model Y + 1,224 Cybercab (651 model-year 2027 + 573 model-year 2026); +117 this week; +117 Cybercabs vs 1,107 on Nov 26."
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-30",
-  "last_checked": "2026-12-02T15:22:00.033Z",
-  "last_checked_pt": "Dec 2, 2026, 7:22 AM PT",
-  "numbers_last_changed": "2026-11-30",
+  "updated": "2026-12-03",
+  "last_checked": "2026-12-03T15:18:53.941Z",
+  "last_checked_pt": "Dec 3, 2026, 7:18 AM PT",
+  "numbers_last_changed": "2026-12-03",
   "statuses": {
     "live_unsupervised": {
       "label": "Live – no monitor",
@@ -26,12 +26,12 @@
     }
   },
   "summary": {
-    "updated": "2026-11-30",
+    "updated": "2026-12-03",
     "cities_live": 9,
     "service_sq_mi": 2469,
-    "cybercabs_registered": 1107,
-    "cybercabs_as_of": "2026-11-26",
-    "fleet_total": 1841,
+    "cybercabs_registered": 1224,
+    "cybercabs_as_of": "2026-12-03",
+    "fleet_total": 1958,
     "other_metrics": {
       "unsupervised_miles_cumulative": {
         "value": "nearly 2,000,000",
