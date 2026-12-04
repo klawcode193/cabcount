@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-03",
-  "last_checked": "2026-12-03T15:18:53.941Z",
-  "last_checked_pt": "Dec 3, 2026, 7:18 AM PT",
-  "numbers_last_changed": "2026-12-03",
+  "updated": "2026-12-04",
+  "last_checked": "2026-12-04T15:18:21.898Z",
+  "last_checked_pt": "Dec 4, 2026, 7:18 AM PT",
+  "numbers_last_changed": "2026-12-04",
   "statuses": {
     "live_unsupervised": {
       "label": "Live – no monitor",
@@ -26,9 +26,9 @@
     }
   },
   "summary": {
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "cities_live": 9,
-    "service_sq_mi": 2469,
+    "service_sq_mi": 2716,
     "cybercabs_registered": 1224,
     "cybercabs_as_of": "2026-12-03",
     "fleet_total": 1958,
@@ -86,8 +86,8 @@
       "cybercab": true,
       "cybercab_public_since": "2026-09-04",
       "cybercab_note": null,
-      "service_area_sq_mi": 443,
-      "service_area_as_of": "2026-11-09",
+      "service_area_sq_mi": 690,
+      "service_area_as_of": "2026-12-02",
       "service_area_history": [
         {
           "date": "2025-06-22",
@@ -123,6 +123,11 @@
           "date": "2026-11-09",
           "sq_mi": 443,
           "note": "Tesla's @robotaxi said a bigger Austin area is live (no figure); Robotaxi Tracker measures ~442-443 sq mi per Electrek, TeslaNorth and Drive Tesla Canada; robotracker.app shows 435. Tracker estimate, Tesla publishes no figure"
+        },
+        {
+          "date": "2026-12-02",
+          "sq_mi": 690,
+          "note": "Tesla's @robotaxi posted 'Getting even bigger in Austin' (Dec 2); Teslarati measures 690.1 sq mi, up from 442.5, adding Pflugerville, Round Rock, Cedar Park and downtown Leander. Tracker estimate, Tesla publishes no figure"
         }
       ],
       "hours": "24/7 (official @robotaxi post Nov 11, 2026: \"Robotaxi now runs 24/7. Every city we're available in.\"; via TeslaNorth. Availability still depends on vehicles in the area)",
@@ -142,7 +147,8 @@
         "https://www.notateslaapp.com/news/4932/tesla-expands-robotaxi-service-launches-unsupervised-rides-in-fort-worth",
         "https://electrek.co/2026/11/09/tesla-robotaxi-san-antonio-launch-geofence/",
         "https://teslanorth.com/2026/11/09/tesla-austin-robotaxi-area-expansion-442/",
-        "https://driveteslacanada.ca/news/tesla-robotaxi-san-antonio-launch-austin-expansion/"
+        "https://driveteslacanada.ca/news/tesla-robotaxi-san-antonio-launch-austin-expansion/",
+        "https://www.teslarati.com/tesla-expands-austin-robotaxi-geofence-to-include-major-suburbs/"
       ],
       "has_page": true
     },
