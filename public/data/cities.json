@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-04",
-  "last_checked": "2026-12-07T15:19:18.491Z",
-  "last_checked_pt": "Dec 7, 2026, 7:19 AM PT",
-  "numbers_last_changed": "2026-12-04",
+  "updated": "2026-12-07",
+  "last_checked": "2026-12-07T16:57:07.188Z",
+  "last_checked_pt": "Dec 7, 2026, 8:57 AM PT",
+  "numbers_last_changed": "2026-12-07",
   "statuses": {
     "live_unsupervised": {
       "label": "Live – no monitor",
@@ -26,7 +26,7 @@
     }
   },
   "summary": {
-    "updated": "2026-12-04",
+    "updated": "2026-12-07",
     "cities_live": 9,
     "service_sq_mi": 2716,
     "cybercabs_registered": 1224,
@@ -34,20 +34,21 @@
     "fleet_total": 1958,
     "other_metrics": {
       "unsupervised_miles_cumulative": {
-        "value": "nearly 2,000,000",
-        "date": "2026-09-30",
-        "note": "Tesla Q3 2026 update: nearly two million cumulative unsupervised Robotaxi miles at quarter end (up eightfold QoQ)",
-        "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/exhibit9914.htm"
+        "value": "over 10 million (whole Robotaxi fleet, Model Y + Cybercab; Tesla live-counter estimate)",
+        "date": "2026-12-02",
+        "note": "Tesla said Dec 2, 2026 its Robotaxi fleet passed 10 million autonomous miles (live safety-page counter ~10.18M, an estimate at the fleet's pace; just over 6M on Nov 24); repeated in @Tesla's Dec 3 post. Detailed safety results still cover 3.1M miles through Oct 18. Previous figure: nearly 2,000,000 unsupervised miles at Sep 30 (Q3 update).",
+        "source": "https://teslanorth.com/2026/12/02/tesla-robotaxi-10-million-autonomous-miles/"
       },
       "nhtsa_cybercab_review": {
         "status": "Audit Query AQ26002 (2026-09-03) escalated to Special Order (2026-09-10); sworn answers now due 2026-10-30 after a 30-day extension; no outcome announced as of 2026-10-20",
         "source": "https://www.thechargeport.com/robotaxi-tracker"
       },
       "cybercab_personal_sales": {
-        "status": "Nov 13, 2026: Tesla began inviting select customers to buy a Cybercab for personal use at $29,990 plus a $299/month Autonomy Subscription; deliveries targeted for December 2026, only in Austin, Dallas, Fort Worth, Houston and San Antonio, and the car drives only inside Robotaxi service areas",
+        "status": "Nov 13, 2026: Tesla began inviting select customers to buy a Cybercab for personal use at $29,990 plus a $299/month Autonomy Subscription; deliveries targeted for December 2026, only in Austin, Dallas, Fort Worth, Houston and San Antonio, and the car drives only inside Robotaxi service areas. Dec 3, 2026 shareholder meeting: Musk said Tesla is 'a little bit slow on selling Cybercab' because there's no easy manual override if one gets stuck, and gave no timeframe for owners putting them to work carrying riders (CNBC).",
         "sources": [
           "https://www.investing.com/news/stock-market-news/tesla-invites-select-customers-to-buy-cybercab-for-personal-use-5027212",
-          "https://www.caranddriver.com/news/a74441018/tesla-cybercab-orders-pricing/"
+          "https://www.caranddriver.com/news/a74441018/tesla-cybercab-orders-pricing/",
+          "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html"
         ]
       },
       "first_responder_plan_update": {
@@ -63,6 +64,13 @@
         "date": "2026-11-16",
         "sources": [
           "https://x.com/robotaxi/status/2122419204762820948"
+        ]
+      },
+      "tesla_cybercab_count_texas": {
+        "status": "Dec 3, 2026: Tesla's @Tesla account said 'There are now over 1,000 Cybercabs in Texas' (no breakdown of how many carry riders); consistent with the Texas registry's 1,224 Cybercabs.",
+        "date": "2026-12-03",
+        "sources": [
+          "https://teslanorth.com/2026/12/03/tesla-robotaxi-next-three-cities-shareholder-meeting/"
         ]
       }
     }
@@ -362,7 +370,7 @@
       "hours": null,
       "permit_date": null,
       "permitted_vehicles": null,
-      "notes": "Unsupervised rides from day one. Oct 30, 2026: Tesla's @robotaxi account said operating hours are now 6am to 2am, without naming cities, so check the app for this area (via Not a Tesla App). Nov 16, 2026: Tesla's Robotaxi account announced 'Now serving more of Miami'; Robotaxi Tracker measures +28 sq mi to 59 sq mi (+92.4%), a tracker calculation, not a Tesla figure (via TeslaNorth). Nov 28, 2026: three truckloads of Robotaxi-decaled Cybercabs were photographed in River Ranch, Florida (photos by @greggertruck, via TeslaNorth and Drive Tesla Canada); destination not confirmed, and Tesla hasn't announced Cybercab rides in Florida (its support page still lists Cybercab in parts of Austin and Dallas only). Dec 1-2, 2026: Tesla's @robotaxi account teased 'Cybercab Miami 12/10' (Dec 10), which would be the first Cybercab city outside Texas; Tesla has not published details, rides not yet live (Teslarati Dec 1, TeslaNorth Dec 1).",
+      "notes": "Unsupervised rides from day one. Oct 30, 2026: Tesla's @robotaxi account said operating hours are now 6am to 2am, without naming cities, so check the app for this area (via Not a Tesla App). Nov 16, 2026: Tesla's Robotaxi account announced 'Now serving more of Miami'; Robotaxi Tracker measures +28 sq mi to 59 sq mi (+92.4%), a tracker calculation, not a Tesla figure (via TeslaNorth). Nov 28, 2026: three truckloads of Robotaxi-decaled Cybercabs were photographed in River Ranch, Florida (photos by @greggertruck, via TeslaNorth and Drive Tesla Canada); destination not confirmed, and Tesla hasn't announced Cybercab rides in Florida (its support page still lists Cybercab in parts of Austin and Dallas only). Dec 1-2, 2026: Tesla's @robotaxi account teased 'Cybercab Miami 12/10' (Dec 10), which would be the first Cybercab city outside Texas; Tesla has not published details, rides not yet live (Teslarati Dec 1, TeslaNorth Dec 1). Dec 3-4, 2026: gold Cybercabs were seen parked at Miami International Airport (Local10), and Tesla's U.S. homepage showed Florida visitors a countdown to the first public Cybercab rides in Miami on Dec 10 at 11 a.m. ET. Tesla still hasn't given a Cybercab service area, fares or fleet size, and riders initially can't choose Cybercab over Model Y (Miami Herald Dec 4).",
       "sources": [
         "https://www.tesla.com/robotaxi",
         "https://www.thechargeport.com/robotaxi-tracker",
@@ -372,7 +380,10 @@
         "https://teslanorth.com/2026/11/28/tesla-cybercab-truckloads-florida-river-ranch/",
         "https://driveteslacanada.ca/news/tesla-cybercabs-spotted-on-trucks-in-florida/",
         "https://www.teslarati.com/welcome-to-vice-city-tesla-cybercab-gets-a-miami-launch-date/",
-        "https://teslanorth.com/2026/12/01/tesla-teases-december-10-for-cybercab-in-miami/"
+        "https://teslanorth.com/2026/12/01/tesla-teases-december-10-for-cybercab-in-miami/",
+        "https://www.local10.com/tech/2026/12/03/tesla-gets-closer-to-deploy-autonomous-robotaxi-in-miami/",
+        "https://www.miamiherald.com/news/local/community/miami-dade/article318375454.html",
+        "https://news.nabulines.com/2026/12/04/tesla-starts-a-countdown-to-cybercab-rides-in-miami-on-december-10"
       ],
       "has_page": true
     },
@@ -471,11 +482,12 @@
       "hours": null,
       "permit_date": null,
       "permitted_vehicles": null,
-      "notes": "Tesla Q2 2026 deck: 'Preparations Underway', no date. First Responder Interaction Plan filed; ~60 robotaxi-spec Model Ys reported staged. Listed as \"coming soon\" on Tesla's Robotaxi Safety Report page (2026-10-21), no date.",
+      "notes": "Tesla Q2 2026 deck: 'Preparations Underway', no date. First Responder Interaction Plan filed; ~60 robotaxi-spec Model Ys reported staged. Listed as \"coming soon\" on Tesla's Robotaxi Safety Report page (2026-10-21), no date. Dec 3, 2026: Tesla's @Tesla account (shareholder meeting day) listed Las Vegas, Jacksonville and Phoenix as 'Coming next', still with no dates; Musk said on stage Las Vegas and Arizona are 'coming soon' (TeslaNorth Dec 3).",
       "sources": [
         "https://www.thechargeport.com/robotaxi-tracker",
         "https://www.notateslaapp.com/news/4860/tesla-names-next-robotaxi-cities-shares-miles-driven-safety-data",
-        "https://www.teslaoracle.com/2026/10/23/tesla-announces-robotaxi-launch-in-four-more-cities-releases-safety-data-via-new-website-no-kittens-were-hurt/"
+        "https://www.teslaoracle.com/2026/10/23/tesla-announces-robotaxi-launch-in-four-more-cities-releases-safety-data-via-new-website-no-kittens-were-hurt/",
+        "https://teslanorth.com/2026/12/03/tesla-robotaxi-next-three-cities-shareholder-meeting/"
       ],
       "has_page": true
     },
@@ -500,11 +512,12 @@
       "hours": null,
       "permit_date": "2026-08-20",
       "permitted_vehicles": 5000,
-      "notes": "Nevada Transportation Authority approved up to 5,000 vehicles across Clark County on 2026-08-20; service must start within 120 days of permit issuance (i.e. by roughly mid-Dec 2026). No riders yet as of late Sept 2026. Listed as \"coming soon\" on Tesla's Robotaxi Safety Report page (2026-10-21), no date.",
+      "notes": "Nevada Transportation Authority approved up to 5,000 vehicles across Clark County on 2026-08-20; service must start within 120 days of permit issuance (i.e. by roughly mid-Dec 2026). No riders yet as of late Sept 2026. Listed as \"coming soon\" on Tesla's Robotaxi Safety Report page (2026-10-21), no date. Dec 3, 2026: Tesla's @Tesla account (shareholder meeting day) listed Las Vegas, Jacksonville and Phoenix as 'Coming next', still with no dates; Musk said on stage Las Vegas and Arizona are 'coming soon' (TeslaNorth Dec 3).",
       "sources": [
         "https://www.thechargeport.com/robotaxi-tracker",
         "https://www.notateslaapp.com/news/4860/tesla-names-next-robotaxi-cities-shares-miles-driven-safety-data",
-        "https://www.teslaoracle.com/2026/10/23/tesla-announces-robotaxi-launch-in-four-more-cities-releases-safety-data-via-new-website-no-kittens-were-hurt/"
+        "https://www.teslaoracle.com/2026/10/23/tesla-announces-robotaxi-launch-in-four-more-cities-releases-safety-data-via-new-website-no-kittens-were-hurt/",
+        "https://teslanorth.com/2026/12/03/tesla-robotaxi-next-three-cities-shareholder-meeting/"
       ],
       "has_page": true
     },
@@ -584,10 +597,11 @@
       "hours": null,
       "permit_date": null,
       "permitted_vehicles": null,
-      "notes": "Listed as \"coming soon\" on Tesla's new Robotaxi Safety Report page (first reported 2026-10-21); no launch date given.",
+      "notes": "Listed as \"coming soon\" on Tesla's new Robotaxi Safety Report page (first reported 2026-10-21); no launch date given. Dec 3, 2026: Tesla's @Tesla account (shareholder meeting day) listed Las Vegas, Jacksonville and Phoenix as 'Coming next', still with no dates; Musk said on stage Las Vegas and Arizona are 'coming soon' (TeslaNorth Dec 3).",
       "sources": [
         "https://www.notateslaapp.com/news/4860/tesla-names-next-robotaxi-cities-shares-miles-driven-safety-data",
-        "https://www.teslaoracle.com/2026/10/23/tesla-announces-robotaxi-launch-in-four-more-cities-releases-safety-data-via-new-website-no-kittens-were-hurt/"
+        "https://www.teslaoracle.com/2026/10/23/tesla-announces-robotaxi-launch-in-four-more-cities-releases-safety-data-via-new-website-no-kittens-were-hurt/",
+        "https://teslanorth.com/2026/12/03/tesla-robotaxi-next-three-cities-shareholder-meeting/"
       ],
       "has_page": true
     },
