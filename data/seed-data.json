@@ -1,7 +1,7 @@
 {
   "meta": {
     "name": "CabCount seed data",
-    "compiled": "2026-12-12",
+    "compiled": "2026-12-13",
     "compiled_tz": "America/Los_Angeles",
     "notes": "Tesla Robotaxi / Cybercab rollout by city. Tesla does not publish fleet counts or service-area sizes; areas are tracker estimates traced from the in-app map (they vary a few % between trackers), fleet numbers are Texas DMV registrations (not cars confirmed running). Re-verify before publishing.",
     "status_values": {
@@ -620,6 +620,13 @@
       "model_y": 734,
       "cybercab": 1224,
       "note": "Texas DMV registry via FSD Database (https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc&service=all, checked Dec 3, 2026): 1,958 registered VINs = 734 Model Y + 1,224 Cybercab (651 model-year 2027 + 573 model-year 2026); +117 this week; +117 Cybercabs vs 1,107 on Nov 26."
+    },
+    {
+      "date": "2026-12-13",
+      "total": 2295,
+      "model_y": 734,
+      "cybercab": 1561,
+      "note": "Texas DMV registry via FSD Database (https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc&service=all, checked Dec 13, 2026): 2,295 registered VINs = 734 Model Y + 1,561 Cybercab (988 model-year 2027 + 573 model-year 2026); +337 this week (+17%), +992 past 30 days."
     }
   ],
   "fleet_sources": [

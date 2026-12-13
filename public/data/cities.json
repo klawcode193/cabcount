@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-12",
-  "last_checked": "2026-12-12T15:17:18.714Z",
-  "last_checked_pt": "Dec 12, 2026, 7:17 AM PT",
-  "numbers_last_changed": "2026-12-12",
+  "updated": "2026-12-13",
+  "last_checked": "2026-12-13T15:19:54.224Z",
+  "last_checked_pt": "Dec 13, 2026, 7:19 AM PT",
+  "numbers_last_changed": "2026-12-13",
   "statuses": {
     "live_unsupervised": {
       "label": "Live – no monitor",
@@ -26,12 +26,12 @@
     }
   },
   "summary": {
-    "updated": "2026-12-12",
+    "updated": "2026-12-13",
     "cities_live": 9,
     "service_sq_mi": 2782,
-    "cybercabs_registered": 1224,
-    "cybercabs_as_of": "2026-12-03",
-    "fleet_total": 1958,
+    "cybercabs_registered": 1561,
+    "cybercabs_as_of": "2026-12-13",
+    "fleet_total": 2295,
     "other_metrics": {
       "unsupervised_miles_cumulative": {
         "value": "over 10 million (whole Robotaxi fleet, Model Y + Cybercab; Tesla live-counter estimate)",
