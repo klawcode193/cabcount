@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-13",
-  "last_checked": "2026-12-14T15:28:31.915Z",
-  "last_checked_pt": "Dec 14, 2026, 7:28 AM PT",
-  "numbers_last_changed": "2026-12-13",
+  "updated": "2026-12-14",
+  "last_checked": "2026-12-14T16:51:39.652Z",
+  "last_checked_pt": "Dec 14, 2026, 8:51 AM PT",
+  "numbers_last_changed": "2026-12-14",
   "statuses": {
     "live_unsupervised": {
       "label": "Live – no monitor",
@@ -26,7 +26,7 @@
     }
   },
   "summary": {
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "cities_live": 9,
     "service_sq_mi": 2782,
     "cybercabs_registered": 1561,
@@ -34,10 +34,10 @@
     "fleet_total": 2295,
     "other_metrics": {
       "unsupervised_miles_cumulative": {
-        "value": "over 10 million (whole Robotaxi fleet, Model Y + Cybercab; Tesla live-counter estimate)",
-        "date": "2026-12-02",
-        "note": "Tesla said Dec 2, 2026 its Robotaxi fleet passed 10 million autonomous miles (live safety-page counter ~10.18M, an estimate at the fleet's pace; just over 6M on Nov 24); repeated in @Tesla's Dec 3 post. Detailed safety results still cover 3.1M miles through Oct 18. Previous figure: nearly 2,000,000 unsupervised miles at Sep 30 (Q3 update).",
-        "source": "https://teslanorth.com/2026/12/02/tesla-robotaxi-10-million-autonomous-miles/"
+        "value": "over 12 million (whole Robotaxi fleet, Model Y + Cybercab; Tesla live-counter estimate)",
+        "date": "2026-12-13",
+        "note": "As of Dec 13, 2026 TeslaNorth reports Tesla's own counter puts fleet-wide autonomous mileage above 12 million (an estimate covering Model Y and Cybercab). Previously: Tesla said Dec 2, 2026 its Robotaxi fleet passed 10 million autonomous miles (live safety-page counter ~10.18M, an estimate at the fleet's pace; just over 6M on Nov 24); repeated in @Tesla's Dec 3 post. Detailed safety results still cover 3.1M miles through Oct 18. Previous figure: nearly 2,000,000 unsupervised miles at Sep 30 (Q3 update).",
+        "source": "https://teslanorth.com/2026/12/13/tesla-robotaxi-wait-times-cybercab-fleet-expansion/"
       },
       "nhtsa_cybercab_review": {
         "status": "Audit Query AQ26002 (2026-09-03) escalated to Special Order (2026-09-10); sworn answers now due 2026-10-30 after a 30-day extension; no outcome announced as of 2026-10-20",
@@ -141,7 +141,7 @@
       "hours": "24/7 (official @robotaxi post Nov 11, 2026: \"Robotaxi now runs 24/7. Every city we're available in.\"; via TeslaNorth. Availability still depends on vehicles in the area)",
       "permit_date": null,
       "permitted_vehicles": null,
-      "notes": "Oct 22, 2026: service area now reaches Circuit of the Americas, and last call moved to 1am. Nov 9, 2026: Tesla said the expanded Austin service area is now live; trackers put it at about 443 sq mi, Tesla's largest.",
+      "notes": "Oct 22, 2026: service area now reaches Circuit of the Americas, and last call moved to 1am. Nov 9, 2026: Tesla said the expanded Austin service area is now live; trackers put it at about 443 sq mi, Tesla's largest. Dec 14, 2026: Tesla Charging announced two private Robotaxi-only Supercharger sites in Austin, 96 stalls and 24 stalls (120 total), the first confirmed Robotaxi-only Superchargers; not open to the public (Teslarati Dec 14). Dec 13, 2026: Tesla's Cybercab engineering lead replied to a rider about long Austin wait times after the expansion, saying 'Wait times motivate us to build and launch cars even faster!' (TeslaNorth).",
       "sources": [
         "https://www.tesla.com/robotaxi",
         "https://robotracker.app/updates?city_id=1&operator_id=1",
@@ -156,7 +156,9 @@
         "https://electrek.co/2026/11/09/tesla-robotaxi-san-antonio-launch-geofence/",
         "https://teslanorth.com/2026/11/09/tesla-austin-robotaxi-area-expansion-442/",
         "https://driveteslacanada.ca/news/tesla-robotaxi-san-antonio-launch-austin-expansion/",
-        "https://www.teslarati.com/tesla-expands-austin-robotaxi-geofence-to-include-major-suburbs/"
+        "https://www.teslarati.com/tesla-expands-austin-robotaxi-geofence-to-include-major-suburbs/",
+        "https://www.teslarati.com/tesla-opens-two-robotaxi-only-superchargers-austin-totaling-120-stalls/",
+        "https://teslanorth.com/2026/12/13/tesla-robotaxi-wait-times-cybercab-fleet-expansion/"
       ],
       "has_page": true
     },
@@ -377,7 +379,7 @@
       "hours": null,
       "permit_date": null,
       "permitted_vehicles": null,
-      "notes": "Unsupervised rides from day one. Oct 30, 2026: Tesla's @robotaxi account said operating hours are now 6am to 2am, without naming cities, so check the app for this area (via Not a Tesla App). Nov 16, 2026: Tesla's Robotaxi account announced 'Now serving more of Miami'; Robotaxi Tracker measures +28 sq mi to 59 sq mi (+92.4%), a tracker calculation, not a Tesla figure (via TeslaNorth). Nov 28, 2026: three truckloads of Robotaxi-decaled Cybercabs were photographed in River Ranch, Florida (photos by @greggertruck, via TeslaNorth and Drive Tesla Canada); destination not confirmed, and Tesla hasn't announced Cybercab rides in Florida (its support page still lists Cybercab in parts of Austin and Dallas only). Dec 1-2, 2026: Tesla's @robotaxi account teased 'Cybercab Miami 12/10' (Dec 10), which would be the first Cybercab city outside Texas; Tesla has not published details, rides not yet live (Teslarati Dec 1, TeslaNorth Dec 1). Dec 3-4, 2026: gold Cybercabs were seen parked at Miami International Airport (Local10), and Tesla's U.S. homepage showed Florida visitors a countdown to the first public Cybercab rides in Miami on Dec 10 at 11 a.m. ET. Tesla still hasn't given a Cybercab service area, fares or fleet size, and riders initially can't choose Cybercab over Model Y (Miami Herald Dec 4). Dec 7, 2026: Tesla's @robotaxi account posted 'Serving more of Miami' with a new map; Not a Tesla App puts the expanded area at about 125 sq mi, up from about 59 (+110%), now crossing Biscayne Bay to Miami Beach and adding South Miami, Coral Gables, Doral/Sweetwater and southern Hialeah (Robotaxi Tracker measures 59.2 to 124.6 sq mi). Miami International Airport is inside the zone but terminal pickups and drop-offs are still not offered. Dec 10, 2026: Cybercab public rides launched in Miami at 11 a.m. ET, the first Cybercab city outside Texas (third overall after Austin and Dallas); $5 rides on launch day; available in Wynwood, Miami Beach, Doral, parts of Hialeah and South Miami (CBS Miami, NBC 6 South Florida). Tesla still hasn't published a Cybercab fleet size.",
+      "notes": "Unsupervised rides from day one. Oct 30, 2026: Tesla's @robotaxi account said operating hours are now 6am to 2am, without naming cities, so check the app for this area (via Not a Tesla App). Nov 16, 2026: Tesla's Robotaxi account announced 'Now serving more of Miami'; Robotaxi Tracker measures +28 sq mi to 59 sq mi (+92.4%), a tracker calculation, not a Tesla figure (via TeslaNorth). Nov 28, 2026: three truckloads of Robotaxi-decaled Cybercabs were photographed in River Ranch, Florida (photos by @greggertruck, via TeslaNorth and Drive Tesla Canada); destination not confirmed, and Tesla hasn't announced Cybercab rides in Florida (its support page still lists Cybercab in parts of Austin and Dallas only). Dec 1-2, 2026: Tesla's @robotaxi account teased 'Cybercab Miami 12/10' (Dec 10), which would be the first Cybercab city outside Texas; Tesla has not published details, rides not yet live (Teslarati Dec 1, TeslaNorth Dec 1). Dec 3-4, 2026: gold Cybercabs were seen parked at Miami International Airport (Local10), and Tesla's U.S. homepage showed Florida visitors a countdown to the first public Cybercab rides in Miami on Dec 10 at 11 a.m. ET. Tesla still hasn't given a Cybercab service area, fares or fleet size, and riders initially can't choose Cybercab over Model Y (Miami Herald Dec 4). Dec 7, 2026: Tesla's @robotaxi account posted 'Serving more of Miami' with a new map; Not a Tesla App puts the expanded area at about 125 sq mi, up from about 59 (+110%), now crossing Biscayne Bay to Miami Beach and adding South Miami, Coral Gables, Doral/Sweetwater and southern Hialeah (Robotaxi Tracker measures 59.2 to 124.6 sq mi). Miami International Airport is inside the zone but terminal pickups and drop-offs are still not offered. Dec 10, 2026: Cybercab public rides launched in Miami at 11 a.m. ET, the first Cybercab city outside Texas (third overall after Austin and Dallas); $5 rides on launch day; available in Wynwood, Miami Beach, Doral, parts of Hialeah and South Miami (CBS Miami, NBC 6 South Florida). Tesla still hasn't published a Cybercab fleet size. Dec 11, 2026: The Verge reported Tesla has about 200 Cybercabs in Miami for the launch at a flat $5 fare, with some riders reporting waits of up to an hour and one Cybercab's butterfly door hitting another car. Dec 12, 2026: Tesla autonomy lead Ashok Elluswamy told a Miami rider on X 'More Cabs coming every week' (TeslaNorth Dec 13). The ~200 figure is a media report, not an official Tesla fleet count.",
       "sources": [
         "https://www.tesla.com/robotaxi",
         "https://www.thechargeport.com/robotaxi-tracker",
@@ -396,7 +398,9 @@
         "https://robotaxitracker.com/updates",
         "https://x.com/robotaxi/status/2130010287076180298",
         "https://www.cbsnews.com/miami/news/tesla-cybercab-launch-miami-third-city-robotaxi-riders-county-officials-waymo/",
-        "https://www.nbcmiami.com/news/local/tesla-launches-cybercab-service-in-miami-with-5-rides/"
+        "https://www.nbcmiami.com/news/local/tesla-launches-cybercab-service-in-miami-with-5-rides/",
+        "https://www.theverge.com/transportation/1055195/long-wait-times-reported-after-launch-of-tesla-cybercab-in-miami",
+        "https://teslanorth.com/2026/12/13/tesla-robotaxi-wait-times-cybercab-fleet-expansion/"
       ],
       "has_page": true
     },
