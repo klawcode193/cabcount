@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-14",
-  "last_checked": "2026-12-15T15:18:36.866Z",
-  "last_checked_pt": "Dec 15, 2026, 7:18 AM PT",
-  "numbers_last_changed": "2026-12-14",
+  "updated": "2026-12-16",
+  "last_checked": "2026-12-16T15:23:02.658Z",
+  "last_checked_pt": "Dec 16, 2026, 7:23 AM PT",
+  "numbers_last_changed": "2026-12-16",
   "statuses": {
     "live_unsupervised": {
       "label": "Live – no monitor",
@@ -26,7 +26,7 @@
     }
   },
   "summary": {
-    "updated": "2026-12-14",
+    "updated": "2026-12-16",
     "cities_live": 9,
     "service_sq_mi": 2782,
     "cybercabs_registered": 1561,
@@ -34,10 +34,10 @@
     "fleet_total": 2295,
     "other_metrics": {
       "unsupervised_miles_cumulative": {
-        "value": "over 12 million (whole Robotaxi fleet, Model Y + Cybercab; Tesla live-counter estimate)",
-        "date": "2026-12-13",
-        "note": "As of Dec 13, 2026 TeslaNorth reports Tesla's own counter puts fleet-wide autonomous mileage above 12 million (an estimate covering Model Y and Cybercab). Previously: Tesla said Dec 2, 2026 its Robotaxi fleet passed 10 million autonomous miles (live safety-page counter ~10.18M, an estimate at the fleet's pace; just over 6M on Nov 24); repeated in @Tesla's Dec 3 post. Detailed safety results still cover 3.1M miles through Oct 18. Previous figure: nearly 2,000,000 unsupervised miles at Sep 30 (Q3 update).",
-        "source": "https://teslanorth.com/2026/12/13/tesla-robotaxi-wait-times-cybercab-fleet-expansion/"
+        "value": "about 14.6 million (14,616,250; whole Robotaxi fleet, Model Y + Cybercab; Tesla live-counter estimate)",
+        "date": "2026-12-15",
+        "note": "On Dec 15, 2026 TeslaNorth reported Tesla's Robotaxi counter showed 14,616,250 estimated autonomous miles, up from just over 12 million when it checked on Dec 10; the counter estimates miles at the fleet's current pace and covers Model Y and Cybercab. Previously: as of Dec 13, 2026 TeslaNorth reported the counter above 12 million; Tesla said Dec 2, 2026 its Robotaxi fleet passed 10 million autonomous miles (live safety-page counter ~10.18M; just over 6M on Nov 24); repeated in @Tesla's Dec 3 post. Detailed safety results still cover 3.1M miles through Oct 18. Previous figure: nearly 2,000,000 unsupervised miles at Sep 30 (Q3 update).",
+        "source": "https://teslanorth.com/2026/12/15/tesla-robotaxi-counter-14-million-estimated-miles/"
       },
       "nhtsa_cybercab_review": {
         "status": "Audit Query AQ26002 (2026-09-03) escalated to Special Order (2026-09-10); sworn answers now due 2026-10-30 after a 30-day extension; no outcome announced as of 2026-10-20",
