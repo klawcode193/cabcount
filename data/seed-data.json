@@ -1,7 +1,7 @@
 {
   "meta": {
     "name": "CabCount seed data",
-    "compiled": "2026-12-16",
+    "compiled": "2026-12-17",
     "compiled_tz": "America/Los_Angeles",
     "notes": "Tesla Robotaxi / Cybercab rollout by city. Tesla does not publish fleet counts or service-area sizes; areas are tracker estimates traced from the in-app map (they vary a few % between trackers), fleet numbers are Texas DMV registrations (not cars confirmed running). Re-verify before publishing.",
     "status_values": {
@@ -90,10 +90,12 @@
         "https://driveteslacanada.ca/news/tesla-robotaxi-san-antonio-launch-austin-expansion/",
         "https://www.teslarati.com/tesla-expands-austin-robotaxi-geofence-to-include-major-suburbs/",
         "https://www.teslarati.com/tesla-opens-two-robotaxi-only-superchargers-austin-totaling-120-stalls/",
-        "https://teslanorth.com/2026/12/13/tesla-robotaxi-wait-times-cybercab-fleet-expansion/"
+        "https://teslanorth.com/2026/12/13/tesla-robotaxi-wait-times-cybercab-fleet-expansion/",
+        "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
+        "https://cybercabtrackr.com/news/cybercab-round-rock-guardrail-service-blocked/"
       ],
       "service_area_note": "2026-11-09: Tesla's @robotaxi account said a bigger Austin service area is now live. About 443 sq mi per Robotaxi Tracker (up ~63% from 272), as reported by Electrek and Drive Tesla Canada; robotracker.app measures 435. Tesla's largest zone again, just ahead of San Antonio's ~274.",
-      "notes": "Oct 22, 2026: service area now reaches Circuit of the Americas, and last call moved to 1am. Nov 9, 2026: Tesla said the expanded Austin service area is now live; trackers put it at about 443 sq mi, Tesla's largest. Dec 14, 2026: Tesla Charging announced two private Robotaxi-only Supercharger sites in Austin, 96 stalls and 24 stalls (120 total), the first confirmed Robotaxi-only Superchargers; not open to the public (Teslarati Dec 14). Dec 13, 2026: Tesla's Cybercab engineering lead replied to a rider about long Austin wait times after the expansion, saying 'Wait times motivate us to build and launch cars even faster!' (TeslaNorth)."
+      "notes": "Oct 22, 2026: service area now reaches Circuit of the Americas, and last call moved to 1am. Nov 9, 2026: Tesla said the expanded Austin service area is now live; trackers put it at about 443 sq mi, Tesla's largest. Dec 14, 2026: Tesla Charging announced two private Robotaxi-only Supercharger sites in Austin, 96 stalls and 24 stalls (120 total), the first confirmed Robotaxi-only Superchargers; not open to the public (Teslarati Dec 14). Dec 13, 2026: Tesla's Cybercab engineering lead replied to a rider about long Austin wait times after the expansion, saying 'Wait times motivate us to build and launch cars even faster!' (TeslaNorth). Dec 16, 2026: Electrek reported Tesla suspended Robotaxi service in Round Rock, just two weeks after the Dec 2 expansion, after a Cybercab hit a highway guardrail end cap near Round Rock on Dec 15; riders' app screenshots showed Round Rock and Pflugerville addresses as 'Service blocked', and Electrek said some high-speed roads around Austin were restricted. Tesla has not commented. By Wednesday evening Dec 16, two riders reported Round Rock trips showing again with limits (routes avoiding roads above 45 mph), which CybercabTrackr called rider reports, not a confirmed restoration. No new measured service-area size has been published, so the 690 sq mi figure (Dec 2) is unchanged."
     },
     {
       "id": "sf-bay-area-ca",
@@ -110,10 +112,12 @@
       "cybercab": false,
       "service_area_sq_mi": 1096,
       "service_area_as_of": "2026-08",
-      "notes": "Runs under a CPUC charter-party (limo) permit TCP0046782-A with a safety driver; Tesla holds only a DMV drivered testing permit. Not listed on tesla.com/robotaxi as an autonomous city. Launch month from 2025 reporting - verify exact day.",
+      "notes": "Runs under a CPUC charter-party (limo) permit TCP0046782-A with a safety driver; Tesla holds only a DMV drivered testing permit. Not listed on tesla.com/robotaxi as an autonomous city. Launch month from 2025 reporting - verify exact day. Dec 16, 2026: The California DMV confirmed Tesla applied for a driverless testing permit and is reviewing it (TechCrunch; first reported by Bloomberg). It is an application only, not an approval: driverless rides would still need the permit, then a deployment permit and CPUC approval to charge for rides. Bay Area rides still have a safety driver (Not a Tesla App, Dec 17).",
       "sources": [
         "https://www.thechargeport.com/robotaxi-tracker",
-        "https://www.notateslaapp.com/news/4632/tesla-expands-robotaxi-geofences-in-dallas-and-austin"
+        "https://www.notateslaapp.com/news/4632/tesla-expands-robotaxi-geofences-in-dallas-and-austin",
+        "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+        "https://www.notateslaapp.com/news/5210/tesla-applies-for-driverless-robotaxi-testing-permit-in-california"
       ]
     },
     {
