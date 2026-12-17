@@ -122,13 +122,29 @@ test('tracker scripts do not transmit visitor input', () => {
 
 test('content security policy blocks remote scripts, forms, and frames', () => {
   const headers = fs.readFileSync(path.join(pub, '_headers'), 'utf8');
+  assert.match(headers, /Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'none'; script-src 'self'; connect-src 'self'; img-src 'self' data: https:\/\/\*\.tile\.openstreetmap\.org; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'/);
+  assert.doesNotMatch(headers, /Content-Security-Policy-Report-Only/);
   assert.match(headers, /script-src 'self'/);
   assert.match(headers, /connect-src 'self'/);
   assert.match(headers, /form-action 'none'/);
   assert.match(headers, /frame-src 'none'/);
+  assert.match(headers, /frame-ancestors 'none'/);
   assert.match(headers, /object-src 'none'/);
+  assert.match(headers, /style-src 'self' 'unsafe-inline'/);
   assert.match(headers, /https:\/\/\*\.tile\.openstreetmap\.org/);
   assert.doesNotMatch(headers, /unsafe-eval|cloudflareinsights/);
+});
+
+test('site-wide security headers harden transport, framing, and browser features', () => {
+  const headers = fs.readFileSync(path.join(pub, '_headers'), 'utf8');
+  assert.match(headers, /\/data\/\*\n  Cache-Control: public, max-age=300\n/);
+  assert.match(headers, /\/vendor\/\*\n  Cache-Control: public, max-age=31536000, immutable\n/);
+  assert.match(headers, /X-Content-Type-Options: nosniff/);
+  assert.match(headers, /Referrer-Policy: strict-origin-when-cross-origin/);
+  assert.match(headers, /Strict-Transport-Security: max-age=31536000; includeSubDomains\n/);
+  assert.doesNotMatch(headers, /preload/);
+  assert.match(headers, /X-Frame-Options: DENY/);
+  assert.match(headers, /Permissions-Policy: camera=\(\), microphone=\(\), geolocation=\(\)/);
 });
 
 test('mobile nav does not hide informational links', () => {
