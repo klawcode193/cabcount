@@ -1,7 +1,7 @@
 {
   "meta": {
     "name": "CabCount seed data",
-    "compiled": "2026-12-18",
+    "compiled": "2026-12-19",
     "compiled_tz": "America/Los_Angeles",
     "notes": "Tesla Robotaxi / Cybercab rollout by city. Tesla does not publish fleet counts or service-area sizes; areas are tracker estimates traced from the in-app map (they vary a few % between trackers), fleet numbers are Texas DMV registrations (not cars confirmed running). Re-verify before publishing.",
     "status_values": {
@@ -352,12 +352,13 @@
       "lng": -112.074,
       "status": "preparing",
       "launched": null,
-      "notes": "Tesla Q2 2026 deck: 'Preparations Underway', no date. First Responder Interaction Plan filed; ~60 robotaxi-spec Model Ys reported staged. Listed as \"coming soon\" on Tesla's Robotaxi Safety Report page (2026-10-21), no date. Dec 3, 2026: Tesla's @Tesla account (shareholder meeting day) listed Las Vegas, Jacksonville and Phoenix as 'Coming next', still with no dates; Musk said on stage Las Vegas and Arizona are 'coming soon' (TeslaNorth Dec 3).",
+      "notes": "Tesla Q2 2026 deck: 'Preparations Underway', no date. First Responder Interaction Plan filed; ~60 robotaxi-spec Model Ys reported staged. Listed as \"coming soon\" on Tesla's Robotaxi Safety Report page (2026-10-21), no date. Dec 3, 2026: Tesla's @Tesla account (shareholder meeting day) listed Las Vegas, Jacksonville and Phoenix as 'Coming next', still with no dates; Musk said on stage Las Vegas and Arizona are 'coming soon' (TeslaNorth Dec 3). Dec 17-18, 2026: Tesla watcher @teslayoda said a senior Arizona Department of Transportation administrator confirmed Tesla 'submitted its authorization request to begin driverless testing and has been approved' (Yoda's X post Dec 17; Drive Tesla, Dec 18). It is approval for driverless testing, not a launch: public rides have not started, and Tesla has not given a date. Phoenix stays 'coming soon'.",
       "sources": [
         "https://www.thechargeport.com/robotaxi-tracker",
         "https://www.notateslaapp.com/news/4860/tesla-names-next-robotaxi-cities-shares-miles-driven-safety-data",
         "https://www.teslaoracle.com/2026/10/23/tesla-announces-robotaxi-launch-in-four-more-cities-releases-safety-data-via-new-website-no-kittens-were-hurt/",
-        "https://teslanorth.com/2026/12/03/tesla-robotaxi-next-three-cities-shareholder-meeting/"
+        "https://teslanorth.com/2026/12/03/tesla-robotaxi-next-three-cities-shareholder-meeting/",
+        "https://driveteslacanada.ca/news/tesla-arizona-driverless-testing-approval/"
       ]
     },
     {
@@ -645,6 +646,13 @@
       "model_y": 734,
       "cybercab": 1613,
       "note": "Texas DMV registry via FSD Database (https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc&service=all, daily table: Dec 18, 2026 = 2,347; Dec 17 = 2,295): 2,347 registered VINs = 734 Model Y + 1,613 Cybercab (1,040 model-year 2027 + 573 model-year 2026); +52 Cybercabs vs 1,561 on Dec 13. Same Dec 18 split on the AI Shift roster API (https://aishiftnews.ca/api/robotaxi-roster, asOf December 18, 2026) and TeslaBytes (https://teslabytes.net/tesla-robotaxi-tracker/, updated December 18, 2026). moovx (https://moovx.com/ev/driverless/cybercab), last checked Dec 18, 2026, 2:17 AM PT, still showed 2,295 (1,561 Cybercab)."
+    },
+    {
+      "date": "2026-12-18",
+      "total": 2446,
+      "model_y": 734,
+      "cybercab": 1712,
+      "note": "Texas DMV registry via FSD Database (https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc&service=all, daily table checked Dec 19, 2026: Dec 18 and Dec 19 = 2,446; Dec 17 = 2,295): 2,446 registered VINs = 734 Model Y + 1,712 Cybercab (1,139 model-year 2027 + 573 model-year 2026); +99 Cybercabs vs 1,613 earlier on Dec 18. Robotaxi Tracker logged the +99 (2,347 to 2,446) on Dec 18, 2026 at 3:33 PM PT (https://robotaxitracker.com/updates/rss.xml), after the morning reading of 2,347. CybercabTrackr says the Dec 18 count of 1,613 Cybercabs rose by another 99 by that evening (https://cybercabtrackr.com/news/texas-cybercab-registrations-reading-by-reading/). Same split on TeslaBytes (https://teslabytes.net/tesla-robotaxi-tracker/, registry snapshot updated December 18, 2026). The AI Shift roster API (https://aishiftnews.ca/api/robotaxi-roster, asOf December 19, 2026) and moovx (https://moovx.com/ev/driverless/cybercab, source date Dec 19, 2026, last checked Dec 19, 2026, 2:17 AM PT) show the same 2,446 (1,712 Cybercab) but date it Dec 19."
     }
   ],
   "fleet_sources": [

@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-18",
-  "last_checked": "2026-12-18T15:19:56.815Z",
-  "last_checked_pt": "Dec 18, 2026, 7:19 AM PT",
-  "numbers_last_changed": "2026-12-18",
+  "updated": "2026-12-19",
+  "last_checked": "2026-12-19T15:23:21.453Z",
+  "last_checked_pt": "Dec 19, 2026, 7:23 AM PT",
+  "numbers_last_changed": "2026-12-19",
   "basis": "Texas DMV registrations (not confirmed active vehicles)",
   "sources": [
     "https://www.thechargeport.com/robotaxi-tracker",
@@ -179,6 +179,13 @@
       "model_y": 734,
       "cybercab": 1613,
       "note": "Texas DMV registry via FSD Database (https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc&service=all, daily table: Dec 18, 2026 = 2,347; Dec 17 = 2,295): 2,347 registered VINs = 734 Model Y + 1,613 Cybercab (1,040 model-year 2027 + 573 model-year 2026); +52 Cybercabs vs 1,561 on Dec 13. Same Dec 18 split on the AI Shift roster API (https://aishiftnews.ca/api/robotaxi-roster, asOf December 18, 2026) and TeslaBytes (https://teslabytes.net/tesla-robotaxi-tracker/, updated December 18, 2026). moovx (https://moovx.com/ev/driverless/cybercab), last checked Dec 18, 2026, 2:17 AM PT, still showed 2,295 (1,561 Cybercab)."
+    },
+    {
+      "date": "2026-12-18",
+      "total": 2446,
+      "model_y": 734,
+      "cybercab": 1712,
+      "note": "Texas DMV registry via FSD Database (https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc&service=all, daily table checked Dec 19, 2026: Dec 18 and Dec 19 = 2,446; Dec 17 = 2,295): 2,446 registered VINs = 734 Model Y + 1,712 Cybercab (1,139 model-year 2027 + 573 model-year 2026); +99 Cybercabs vs 1,613 earlier on Dec 18. Robotaxi Tracker logged the +99 (2,347 to 2,446) on Dec 18, 2026 at 3:33 PM PT (https://robotaxitracker.com/updates/rss.xml), after the morning reading of 2,347. CybercabTrackr says the Dec 18 count of 1,613 Cybercabs rose by another 99 by that evening (https://cybercabtrackr.com/news/texas-cybercab-registrations-reading-by-reading/). Same split on TeslaBytes (https://teslabytes.net/tesla-robotaxi-tracker/, registry snapshot updated December 18, 2026). The AI Shift roster API (https://aishiftnews.ca/api/robotaxi-roster, asOf December 19, 2026) and moovx (https://moovx.com/ev/driverless/cybercab, source date Dec 19, 2026, last checked Dec 19, 2026, 2:17 AM PT) show the same 2,446 (1,712 Cybercab) but date it Dec 19."
     }
   ]
 }

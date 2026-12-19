@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-18",
-  "last_checked": "2026-12-18T15:19:56.815Z",
-  "last_checked_pt": "Dec 18, 2026, 7:19 AM PT",
-  "numbers_last_changed": "2026-12-18",
+  "updated": "2026-12-19",
+  "last_checked": "2026-12-19T15:23:21.453Z",
+  "last_checked_pt": "Dec 19, 2026, 7:23 AM PT",
+  "numbers_last_changed": "2026-12-19",
   "statuses": {
     "live_unsupervised": {
       "label": "Live – no monitor",
@@ -26,12 +26,12 @@
     }
   },
   "summary": {
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "cities_live": 9,
     "service_sq_mi": 2782,
-    "cybercabs_registered": 1613,
+    "cybercabs_registered": 1712,
     "cybercabs_as_of": "2026-12-18",
-    "fleet_total": 2347,
+    "fleet_total": 2446,
     "other_metrics": {
       "unsupervised_miles_cumulative": {
         "value": "about 14.6 million (14,616,250; whole Robotaxi fleet, Model Y + Cybercab; Tesla live-counter estimate)",
@@ -506,12 +506,13 @@
       "hours": null,
       "permit_date": null,
       "permitted_vehicles": null,
-      "notes": "Tesla Q2 2026 deck: 'Preparations Underway', no date. First Responder Interaction Plan filed; ~60 robotaxi-spec Model Ys reported staged. Listed as \"coming soon\" on Tesla's Robotaxi Safety Report page (2026-10-21), no date. Dec 3, 2026: Tesla's @Tesla account (shareholder meeting day) listed Las Vegas, Jacksonville and Phoenix as 'Coming next', still with no dates; Musk said on stage Las Vegas and Arizona are 'coming soon' (TeslaNorth Dec 3).",
+      "notes": "Tesla Q2 2026 deck: 'Preparations Underway', no date. First Responder Interaction Plan filed; ~60 robotaxi-spec Model Ys reported staged. Listed as \"coming soon\" on Tesla's Robotaxi Safety Report page (2026-10-21), no date. Dec 3, 2026: Tesla's @Tesla account (shareholder meeting day) listed Las Vegas, Jacksonville and Phoenix as 'Coming next', still with no dates; Musk said on stage Las Vegas and Arizona are 'coming soon' (TeslaNorth Dec 3). Dec 17-18, 2026: Tesla watcher @teslayoda said a senior Arizona Department of Transportation administrator confirmed Tesla 'submitted its authorization request to begin driverless testing and has been approved' (Yoda's X post Dec 17; Drive Tesla, Dec 18). It is approval for driverless testing, not a launch: public rides have not started, and Tesla has not given a date. Phoenix stays 'coming soon'.",
       "sources": [
         "https://www.thechargeport.com/robotaxi-tracker",
         "https://www.notateslaapp.com/news/4860/tesla-names-next-robotaxi-cities-shares-miles-driven-safety-data",
         "https://www.teslaoracle.com/2026/10/23/tesla-announces-robotaxi-launch-in-four-more-cities-releases-safety-data-via-new-website-no-kittens-were-hurt/",
-        "https://teslanorth.com/2026/12/03/tesla-robotaxi-next-three-cities-shareholder-meeting/"
+        "https://teslanorth.com/2026/12/03/tesla-robotaxi-next-three-cities-shareholder-meeting/",
+        "https://driveteslacanada.ca/news/tesla-arizona-driverless-testing-approval/"
       ],
       "has_page": true
     },
