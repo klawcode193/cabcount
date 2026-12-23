@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-20",
-  "last_checked": "2026-12-20T15:20:55.579Z",
-  "last_checked_pt": "Dec 20, 2026, 7:20 AM PT",
-  "numbers_last_changed": "2026-12-20",
+  "updated": "2026-12-23",
+  "last_checked": "2026-12-23T16:39:34.053Z",
+  "last_checked_pt": "Dec 23, 2026, 8:39 AM PT",
+  "numbers_last_changed": "2026-12-23",
   "statuses": {
     "live_unsupervised": {
       "label": "Live – no monitor",
@@ -26,29 +26,31 @@
     }
   },
   "summary": {
-    "updated": "2026-12-20",
+    "updated": "2026-12-23",
     "cities_live": 9,
     "service_sq_mi": 2782,
-    "cybercabs_registered": 1712,
-    "cybercabs_as_of": "2026-12-18",
-    "fleet_total": 2446,
+    "cybercabs_registered": 2128,
+    "cybercabs_as_of": "2026-12-23",
+    "fleet_total": 2862,
     "other_metrics": {
       "unsupervised_miles_cumulative": {
-        "value": "about 16.1 million (16,053,254; whole Robotaxi fleet, Model Y + Cybercab; Tesla live-counter estimate)",
-        "date": "2026-12-19",
-        "note": "As of Dec 19, 2026, 5 PM UTC (9 AM PT), robotaxistatus.com reported Tesla's Robotaxi counter at 16,053,254 estimated autonomous miles, passing 16 million around Dec 19 (+425,091 since Dec 18); the counter estimates miles at the fleet's current pace and covers Model Y and Cybercab. Previously: On Dec 15, 2026 TeslaNorth reported Tesla's Robotaxi counter showed 14,616,250 estimated autonomous miles, up from just over 12 million when it checked on Dec 10; the counter estimates miles at the fleet's current pace and covers Model Y and Cybercab. Previously: as of Dec 13, 2026 TeslaNorth reported the counter above 12 million; Tesla said Dec 2, 2026 its Robotaxi fleet passed 10 million autonomous miles (live safety-page counter ~10.18M; just over 6M on Nov 24); repeated in @Tesla's Dec 3 post. Detailed safety results still cover 3.1M miles through Oct 18. Previous figure: nearly 2,000,000 unsupervised miles at Sep 30 (Q3 update).",
-        "source": "https://robotaxistatus.com/news/2026-12-19"
+        "value": "about 17.2 million (17,220,019; whole Robotaxi fleet, Model Y + Cybercab; Tesla live-counter estimate)",
+        "date": "2026-12-22",
+        "note": "As of Dec 22, 2026, 5 PM UTC (9 AM PT), robotaxistatus.com reported Tesla's Robotaxi counter at 17,220,019 estimated autonomous miles (+345,208 since Dec 21), about 2.6 million a week; the counter estimates miles at the fleet's current pace and covers Model Y and Cybercab. TeslaNorth saw 17,019,698 on Dec 21 (https://teslanorth.com/2026/12/21/tesla-robotaxi-counter-17-million-estimated-miles/). Previously: As of Dec 19, 2026, 5 PM UTC (9 AM PT), robotaxistatus.com reported Tesla's Robotaxi counter at 16,053,254 estimated autonomous miles, passing 16 million around Dec 19 (+425,091 since Dec 18); the counter estimates miles at the fleet's current pace and covers Model Y and Cybercab. Previously: On Dec 15, 2026 TeslaNorth reported Tesla's Robotaxi counter showed 14,616,250 estimated autonomous miles, up from just over 12 million when it checked on Dec 10; the counter estimates miles at the fleet's current pace and covers Model Y and Cybercab. Previously: as of Dec 13, 2026 TeslaNorth reported the counter above 12 million; Tesla said Dec 2, 2026 its Robotaxi fleet passed 10 million autonomous miles (live safety-page counter ~10.18M; just over 6M on Nov 24); repeated in @Tesla's Dec 3 post. Detailed safety results still cover 3.1M miles through Oct 18. Previous figure: nearly 2,000,000 unsupervised miles at Sep 30 (Q3 update).",
+        "source": "https://robotaxistatus.com/news/2026-12-22"
       },
       "nhtsa_cybercab_review": {
         "status": "Audit Query AQ26002 (2026-09-03) escalated to Special Order (2026-09-10); sworn answers now due 2026-10-30 after a 30-day extension; no outcome announced as of 2026-10-20",
         "source": "https://www.thechargeport.com/robotaxi-tracker"
       },
       "cybercab_personal_sales": {
-        "status": "Nov 13, 2026: Tesla began inviting select customers to buy a Cybercab for personal use at $29,990 plus a $299/month Autonomy Subscription; deliveries targeted for December 2026, only in Austin, Dallas, Fort Worth, Houston and San Antonio, and the car drives only inside Robotaxi service areas. Dec 3, 2026 shareholder meeting: Musk said Tesla is 'a little bit slow on selling Cybercab' because there's no easy manual override if one gets stuck, and gave no timeframe for owners putting them to work carrying riders (CNBC).",
+        "status": "Nov 13, 2026: Tesla began inviting select customers to buy a Cybercab for personal use at $29,990 plus a $299/month Autonomy Subscription; deliveries targeted for December 2026, only in Austin, Dallas, Fort Worth, Houston and San Antonio, and the car drives only inside Robotaxi service areas. Dec 3, 2026 shareholder meeting: Musk said Tesla is 'a little bit slow on selling Cybercab' because there's no easy manual override if one gets stuck, and gave no timeframe for owners putting them to work carrying riders (CNBC). Dec 23, 2026: two invited buyers (including Austin real estate agent Matt Holm) said Tesla scheduled the first private Cybercab handovers in Austin for Dec 23; Holm's car was expected to drive itself to the paperwork signing (EVXL, 7:27 AM ET Dec 23). Holm's paperwork shows $32,299.88 with tax and fees. Tesla has not announced the deliveries, and completion was not yet confirmed when this was checked.",
         "sources": [
           "https://www.investing.com/news/stock-market-news/tesla-invites-select-customers-to-buy-cybercab-for-personal-use-5027212",
           "https://www.caranddriver.com/news/a74441018/tesla-cybercab-orders-pricing/",
-          "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html"
+          "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
+          "https://evxl.co/2026/12/23/tesla-cybercab-first-private-deliveries-austin-kalanick/",
+          "https://www.notateslaapp.com/news/5227/tesla-expected-to-deliver-first-cybercab-in-next-48-hours"
         ]
       },
       "first_responder_plan_update": {
@@ -141,7 +143,7 @@
       "hours": "24/7 (official @robotaxi post Nov 11, 2026: \"Robotaxi now runs 24/7. Every city we're available in.\"; via TeslaNorth. Availability still depends on vehicles in the area)",
       "permit_date": null,
       "permitted_vehicles": null,
-      "notes": "Oct 22, 2026: service area now reaches Circuit of the Americas, and last call moved to 1am. Nov 9, 2026: Tesla said the expanded Austin service area is now live; trackers put it at about 443 sq mi, Tesla's largest. Dec 14, 2026: Tesla Charging announced two private Robotaxi-only Supercharger sites in Austin, 96 stalls and 24 stalls (120 total), the first confirmed Robotaxi-only Superchargers; not open to the public (Teslarati Dec 14). Dec 13, 2026: Tesla's Cybercab engineering lead replied to a rider about long Austin wait times after the expansion, saying 'Wait times motivate us to build and launch cars even faster!' (TeslaNorth). Dec 16, 2026: Electrek reported Tesla suspended Robotaxi service in Round Rock, just two weeks after the Dec 2 expansion, after a Cybercab hit a highway guardrail end cap near Round Rock on Dec 15; riders' app screenshots showed Round Rock and Pflugerville addresses as 'Service blocked', and Electrek said some high-speed roads around Austin were restricted. Tesla has not commented. By Wednesday evening Dec 16, two riders reported Round Rock trips showing again with limits (routes avoiding roads above 45 mph), which CybercabTrackr called rider reports, not a confirmed restoration. No new measured service-area size has been published, so the 690 sq mi figure (Dec 2) is unchanged. Dec 17, 2026: Not a Tesla App reported Robotaxis still appear to be avoiding roads with speed limits of 45 mph or higher, so Austin's zone is effectively split: riders can book within Round Rock or within Austin, but trips between them are almost impossible, and trips to The Domain take longer routes. It said the service-area maps have not changed, and Tesla has not said whether the restriction is temporary. The 690 sq mi figure (Dec 2) is unchanged.",
+      "notes": "Oct 22, 2026: service area now reaches Circuit of the Americas, and last call moved to 1am. Nov 9, 2026: Tesla said the expanded Austin service area is now live; trackers put it at about 443 sq mi, Tesla's largest. Dec 14, 2026: Tesla Charging announced two private Robotaxi-only Supercharger sites in Austin, 96 stalls and 24 stalls (120 total), the first confirmed Robotaxi-only Superchargers; not open to the public (Teslarati Dec 14). Dec 13, 2026: Tesla's Cybercab engineering lead replied to a rider about long Austin wait times after the expansion, saying 'Wait times motivate us to build and launch cars even faster!' (TeslaNorth). Dec 16, 2026: Electrek reported Tesla suspended Robotaxi service in Round Rock, just two weeks after the Dec 2 expansion, after a Cybercab hit a highway guardrail end cap near Round Rock on Dec 15; riders' app screenshots showed Round Rock and Pflugerville addresses as 'Service blocked', and Electrek said some high-speed roads around Austin were restricted. Tesla has not commented. By Wednesday evening Dec 16, two riders reported Round Rock trips showing again with limits (routes avoiding roads above 45 mph), which CybercabTrackr called rider reports, not a confirmed restoration. No new measured service-area size has been published, so the 690 sq mi figure (Dec 2) is unchanged. Dec 17, 2026: Not a Tesla App reported Robotaxis still appear to be avoiding roads with speed limits of 45 mph or higher, so Austin's zone is effectively split: riders can book within Round Rock or within Austin, but trips between them are almost impossible, and trips to The Domain take longer routes. It said the service-area maps have not changed, and Tesla has not said whether the restriction is temporary. The 690 sq mi figure (Dec 2) is unchanged. Dec 20, 2026: Drive Tesla Canada reported, from rider screenshots shared on X Dec 19, that Tesla partially restored Robotaxi rides in Round Rock: Cybercab and Model Y rides can be booked to some destinations there, while some areas remain inaccessible; Tesla has not commented. Round Rock police said preliminary findings show the Cybercab took evasive action before hitting the barrier, and NHTSA has not opened a formal investigation. As of Dec 23, 2026, TIKR still said Tesla has given no restart date for the full Round Rock and Pflugerville area. No new service-area size has been published, so the 690 sq mi figure (Dec 2) is unchanged.",
       "sources": [
         "https://www.tesla.com/robotaxi",
         "https://robotracker.app/updates?city_id=1&operator_id=1",
@@ -161,7 +163,9 @@
         "https://teslanorth.com/2026/12/13/tesla-robotaxi-wait-times-cybercab-fleet-expansion/",
         "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/",
         "https://cybercabtrackr.com/news/cybercab-round-rock-guardrail-service-blocked/",
-        "https://www.notateslaapp.com/news/5213/tesla-pulls-robotaxis-from-45-mph-roads-after-cybercab-crash-dividing-service-areas"
+        "https://www.notateslaapp.com/news/5213/tesla-pulls-robotaxis-from-45-mph-roads-after-cybercab-crash-dividing-service-areas",
+        "https://driveteslacanada.ca/news/tesla-robotaxi-round-rock-cybercab-crash/",
+        "https://www.tikr.com/blog/musk-calls-cybercab-something-special-tesla-halted-it-in-two-texas-suburbs-after-a-crash-bulls-need-a-restart-date"
       ],
       "has_page": true
     },
@@ -245,7 +249,7 @@
       "hours": null,
       "permit_date": null,
       "permitted_vehicles": null,
-      "notes": "City of Dallas memo dates launch April 19, 2026; Tesla says it intends to cover all of Dallas. Oct 28, 2026: the Robotaxi app is showing new riders a free first ride (\"First ride on us\", $0.00) in Dallas and Houston but not Austin, per an app screenshot shared on X Oct 28 (via TeslaNorth). Tesla hasn't announced it officially. Oct 30, 2026: Tesla's @robotaxi account said operating hours are now 6am to 2am, without naming cities, so check the app for this area (via Not a Tesla App). Nov 11, 2026: Tesla said Robotaxi now runs 24/7 in every city it serves (via TeslaNorth). Nov 13, 2026: Dallas is one of five Texas cities (with Austin, Fort Worth, Houston, San Antonio) where invited buyers can take delivery of a personal Cybercab (Reuters; delivery city list per Car and Driver). Nov 25, 2026: Tesla's @robotaxi account said the Dallas service area grew wider (new boundary stretches north past University Park toward Farmers Branch, Addison and Richardson), with more cars and lower fares; no new square mileage or fare given (via TeslaNorth). Nov 27, 2026: Robotaxi Tracker measured the Nov 25 expansion at about 150 sq mi, up from ~82 (Richardson-Garland Herald).",
+      "notes": "City of Dallas memo dates launch April 19, 2026; Tesla says it intends to cover all of Dallas. Oct 28, 2026: the Robotaxi app is showing new riders a free first ride (\"First ride on us\", $0.00) in Dallas and Houston but not Austin, per an app screenshot shared on X Oct 28 (via TeslaNorth). Tesla hasn't announced it officially. Oct 30, 2026: Tesla's @robotaxi account said operating hours are now 6am to 2am, without naming cities, so check the app for this area (via Not a Tesla App). Nov 11, 2026: Tesla said Robotaxi now runs 24/7 in every city it serves (via TeslaNorth). Nov 13, 2026: Dallas is one of five Texas cities (with Austin, Fort Worth, Houston, San Antonio) where invited buyers can take delivery of a personal Cybercab (Reuters; delivery city list per Car and Driver). Nov 25, 2026: Tesla's @robotaxi account said the Dallas service area grew wider (new boundary stretches north past University Park toward Farmers Branch, Addison and Richardson), with more cars and lower fares; no new square mileage or fare given (via TeslaNorth). Nov 27, 2026: Robotaxi Tracker measured the Nov 25 expansion at about 150 sq mi, up from ~82 (Richardson-Garland Herald). Dec 23, 2026: a Dallas rider said pickups that used to take under 5 minutes now more often take 8 to 10; Tesla's Robotaxi lead (@EricETesla) replied 'Addressing this rapidly' (via Robotaxi Radar and CybercabTrackr). No service-area change.",
       "sources": [
         "https://www.reuters.com/business/autos-transportation/tesla-rolls-out-robotaxis-dallas-houston-2026-04-18/",
         "https://dallascityhall.com/government/citymanager/Documents/FY25-26%20Memos/Launch%20of%20Tesla%20Robotaxi%20Services.pdf",
@@ -263,7 +267,8 @@
         "https://www.audacy.com/krld/news/local/teslas-cybercab-begins-picking-up-passengers-in-dallas",
         "https://www.notateslaapp.com/news/5055/tesla-expands-dallas-robotaxi-area-by-a-whole-square-mile",
         "https://teslanorth.com/2026/11/25/tesla-robotaxi-dallas-expansion-lower-fares/",
-        "https://richardson-garlandherald.com/2026/11/27/tesla-expands-driverless-robotaxi-service-into-south-richardson/"
+        "https://richardson-garlandherald.com/2026/11/27/tesla-expands-driverless-robotaxi-service-into-south-richardson/",
+        "https://x.com/RobotaxiRadar/status/2135701715831620047"
       ],
       "has_page": true
     },

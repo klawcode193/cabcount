@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-20",
-  "last_checked": "2026-12-20T15:20:55.579Z",
-  "last_checked_pt": "Dec 20, 2026, 7:20 AM PT",
-  "numbers_last_changed": "2026-12-20",
+  "updated": "2026-12-23",
+  "last_checked": "2026-12-23T16:39:34.053Z",
+  "last_checked_pt": "Dec 23, 2026, 8:39 AM PT",
+  "numbers_last_changed": "2026-12-23",
   "basis": "Texas DMV registrations (not confirmed active vehicles)",
   "sources": [
     "https://www.thechargeport.com/robotaxi-tracker",
@@ -186,6 +186,13 @@
       "model_y": 734,
       "cybercab": 1712,
       "note": "Texas DMV registry via FSD Database (https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc&service=all, daily table checked Dec 19, 2026: Dec 18 and Dec 19 = 2,446; Dec 17 = 2,295): 2,446 registered VINs = 734 Model Y + 1,712 Cybercab (1,139 model-year 2027 + 573 model-year 2026); +99 Cybercabs vs 1,613 earlier on Dec 18. Robotaxi Tracker logged the +99 (2,347 to 2,446) on Dec 18, 2026 at 3:33 PM PT (https://robotaxitracker.com/updates/rss.xml), after the morning reading of 2,347. CybercabTrackr says the Dec 18 count of 1,613 Cybercabs rose by another 99 by that evening (https://cybercabtrackr.com/news/texas-cybercab-registrations-reading-by-reading/). Same split on TeslaBytes (https://teslabytes.net/tesla-robotaxi-tracker/, registry snapshot updated December 18, 2026). The AI Shift roster API (https://aishiftnews.ca/api/robotaxi-roster, asOf December 19, 2026) and moovx (https://moovx.com/ev/driverless/cybercab, source date Dec 19, 2026, last checked Dec 19, 2026, 2:17 AM PT) show the same 2,446 (1,712 Cybercab) but date it Dec 19."
+    },
+    {
+      "date": "2026-12-23",
+      "total": 2862,
+      "model_y": 734,
+      "cybercab": 2128,
+      "note": "Texas DMV registry via FSD Database (https://fsddb.com/robotaxi?operator=tesla-robotaxi-llc&service=all, checked Dec 23, 2026: daily table Dec 19 to Dec 22 = 2,446, Dec 23 = 2,862; 7-day change +567): 2,862 registered VINs = 734 Model Y + 2,128 Cybercab (1,555 model-year 2027 + 573 model-year 2026); +416 Cybercabs, all model-year 2027, added Dec 23, the largest single-day addition yet. Robotaxi Tracker logged TxDMV +416 Teslas (2,446 to 2,862) on Dec 23, 2026 at 12:10 GMT (https://robotaxitracker.com/updates/rss.xml). Same total on robotaxistatus.com (https://robotaxistatus.com/news/2026-12-23), EV (https://eletric-vehicles.com/tesla/tesla-adds-record-416-cybercabs-in-texas-in-a-day-fleet-hits-2862/, Dec 23, 2026) and CybercabTrackr (https://cybercabtrackr.com/news/, Dec 23: 2,128 Cybercabs). The count was unchanged at 2,446 from Dec 18 through Dec 22 (EVXL count Dec 21: https://evxl.co/2026/12/22/tesla-cybercabs-lead-waymo-texas-roster-1712/). Registrations, not cars confirmed in service."
     }
   ]
 }
