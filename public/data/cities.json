@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-23",
-  "last_checked": "2026-12-23T16:39:34.053Z",
-  "last_checked_pt": "Dec 23, 2026, 8:39 AM PT",
-  "numbers_last_changed": "2026-12-23",
+  "updated": "2026-12-24",
+  "last_checked": "2026-12-24T15:20:36.972Z",
+  "last_checked_pt": "Dec 24, 2026, 7:20 AM PT",
+  "numbers_last_changed": "2026-12-24",
   "statuses": {
     "live_unsupervised": {
       "label": "Live – no monitor",
@@ -26,7 +26,7 @@
     }
   },
   "summary": {
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "cities_live": 9,
     "service_sq_mi": 2782,
     "cybercabs_registered": 2128,
@@ -44,13 +44,16 @@
         "source": "https://www.thechargeport.com/robotaxi-tracker"
       },
       "cybercab_personal_sales": {
-        "status": "Nov 13, 2026: Tesla began inviting select customers to buy a Cybercab for personal use at $29,990 plus a $299/month Autonomy Subscription; deliveries targeted for December 2026, only in Austin, Dallas, Fort Worth, Houston and San Antonio, and the car drives only inside Robotaxi service areas. Dec 3, 2026 shareholder meeting: Musk said Tesla is 'a little bit slow on selling Cybercab' because there's no easy manual override if one gets stuck, and gave no timeframe for owners putting them to work carrying riders (CNBC). Dec 23, 2026: two invited buyers (including Austin real estate agent Matt Holm) said Tesla scheduled the first private Cybercab handovers in Austin for Dec 23; Holm's car was expected to drive itself to the paperwork signing (EVXL, 7:27 AM ET Dec 23). Holm's paperwork shows $32,299.88 with tax and fees. Tesla has not announced the deliveries, and completion was not yet confirmed when this was checked.",
+        "status": "Nov 13, 2026: Tesla began inviting select customers to buy a Cybercab for personal use at $29,990 plus a $299/month Autonomy Subscription; deliveries targeted for December 2026, only in Austin, Dallas, Fort Worth, Houston and San Antonio, and the car drives only inside Robotaxi service areas. Dec 3, 2026 shareholder meeting: Musk said Tesla is 'a little bit slow on selling Cybercab' because there's no easy manual override if one gets stuck, and gave no timeframe for owners putting them to work carrying riders (CNBC). Dec 23, 2026: two invited buyers (including Austin real estate agent Matt Holm) said Tesla scheduled the first private Cybercab handovers in Austin for Dec 23; Holm's car was expected to drive itself to the paperwork signing (EVXL, 7:27 AM ET Dec 23). Holm's paperwork shows $32,299.88 with tax and fees. Later on Dec 23, 2026, Holm posted video of his gold Cybercab driving itself from the factory to his Austin home with no one inside, and Musk wrote on X, 'First Cybercab delivery to an external customer' (TechCrunch, Dec 23, 2026; Not a Tesla App, Dec 23, 2026). Tesla's @robotaxi account posted 'Cybercab delivering itself to customer' and 'Cybercab out to a regular person before 2027' the same day (https://x.com/robotaxi/status/2135775744588705909, https://x.com/robotaxi/status/2135826563237310971). Reuters and The Verge also reported the first private delivery on Dec 23.",
         "sources": [
           "https://www.investing.com/news/stock-market-news/tesla-invites-select-customers-to-buy-cybercab-for-personal-use-5027212",
           "https://www.caranddriver.com/news/a74441018/tesla-cybercab-orders-pricing/",
           "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
           "https://evxl.co/2026/12/23/tesla-cybercab-first-private-deliveries-austin-kalanick/",
-          "https://www.notateslaapp.com/news/5227/tesla-expected-to-deliver-first-cybercab-in-next-48-hours"
+          "https://www.notateslaapp.com/news/5227/tesla-expected-to-deliver-first-cybercab-in-next-48-hours",
+          "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+          "https://www.notateslaapp.com/news/5245/tesla-makes-history-with-first-personal-cybercab-delivery",
+          "https://www.reuters.com/business/autos-transportation/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-2026-12-23/"
         ]
       },
       "first_responder_plan_update": {
