@@ -171,7 +171,11 @@ fs.writeFileSync(path.join(out, 'privacy.html'), head({ title: 'Privacy | CabCou
 <li><strong>Map images.</strong> The homepage map loads tiles from OpenStreetMap (<span class="muted">tile.openstreetmap.org</span>). Your IP address, the map area you view, and this site's address as the referrer are sent to OpenStreetMap so those images can be drawn. Links to sources, Beam42, YouTube, and OpenStreetMap load those sites only if you follow them. Page scripts and styles are files on this site.</li>
 </ul>
 <p>This page does not say that a visit creates no data. CabCount does not ask you to submit information. Hosting logs, map tiles, and a host-inserted analytics tag can still involve another party.</p>
-</section></main>` + foot());
+</section>
+<section class="card"><h2>Children under 13</h2>
+<p>CabCount is a general-audience informational site. It is not directed to children under 13, and it does not knowingly collect personal information from children under 13. If you believe we have received information from a child under 13, contact us using the contact below and we will delete it.</p></section>
+<section class="card"><h2>Contact</h2>
+<p>For privacy questions or requests, use the contact listed on the <a href="https://beam42.space/privacy" rel="noopener">Beam42 privacy page</a>. CabCount is made by Beam42.</p></section></main>` + foot());
 
 // ---------- sitemap / robots ----------
 fs.writeFileSync(path.join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map(p => `  <url><loc>${SITE}${p}</loc><lastmod>${seed.meta.compiled}</lastmod></url>`).join('\n')}\n</urlset>\n`);
