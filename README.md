@@ -22,7 +22,7 @@ Static Tesla Robotaxi / Cybercab rollout tracker. Plain HTML/CSS/JS, Leaflet + O
 ## Visitor information
 The public site does not include email signup, alerts, accounts, contact forms, or sighting submissions. Do not add those back. Drafts in `newsletter/` are unpublished files in the repo; they are not served and they are not a send path. This repo does not cancel mailing-list accounts or delete subscriber data.
 
-Cloudflare may still keep access and security logs, add network-error reporting headers, and insert a Web Analytics script on the live site. `public/_headers` sets a Content Security Policy that allows scripts and connections only from this site, and map images only from this site or OpenStreetMap. That policy does not turn off Cloudflare's own logs. The homepage map loads tiles from `tile.openstreetmap.org`.
+Cloudflare may still keep access and security logs, add network-error reporting headers, and insert a Web Analytics script on the live site. `public/_headers` sets a Content Security Policy that allows scripts from this site and `https://static.cloudflareinsights.com`, connections to this site and `https://cloudflareinsights.com`, and map images from this site or OpenStreetMap. That policy does not turn off Cloudflare's own logs. The homepage map loads tiles from `tile.openstreetmap.org`.
 
 ## Cloudflare Pages
 Connect the GitHub repo in Cloudflare Pages:
