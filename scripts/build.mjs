@@ -12,7 +12,7 @@ const STATUS = {
   live_unsupervised: { label: 'Live – no monitor', color: '#22c55e' },
   live_safety_driver: { label: 'Live – safety driver', color: '#3b82f6' },
   preparing: { label: 'Preparing / Permitted', color: '#f59e0b' },
-  testing_sightings: { label: 'Testing / Sightings', color: '#a855f7' },
+  testing_sightings: { label: 'Testing / Sightings', color: '#c084fc' },
   requested: { label: 'Requested', color: '#64748b' },
 };
 // Approximate centroids for reader-requested places (seed has no coords) — map placement only.
@@ -75,7 +75,7 @@ ${extraHead}<link rel="stylesheet" href="/css/style.css"></head><body>
 <nav><a href="/#map">Map</a><a href="/sightings.html">Sightings</a><a href="/about.html">About</a><a href="/privacy.html">Privacy</a></nav></header>`;
 const sponsor = `<aside class="card sponsor"><span class="small muted">SPONSOR</span><h3>Sponsor CabCount</h3><p>Sponsorship slots on the homepage and city pages. <a href="/about.html#sponsor">Learn more</a></p></aside>`;
 const foot = (scripts = '') => `<footer class="foot"><p>CabCount is an independent tracker. <strong>Not affiliated with Tesla, Inc.</strong> Fleet numbers are registrations; service areas are estimates.</p>
-<p>Made by <a href="https://beam42.space" rel="noopener">Beam42</a> · <a href="https://www.youtube.com/@beam42space" rel="noopener">Beam42 on YouTube</a> · <a href="/about.html">About &amp; sources</a> · <a href="/privacy.html">Privacy</a> · <a href="/sitemap.xml">Sitemap</a></p></footer>${scripts}</body></html>`;
+<p>Made by <a href="https://beam42.space" rel="noopener">Beam42</a> · <a href="https://www.youtube.com/@beam42space" rel="noopener">Beam42 on YouTube</a> · <a href="/about.html">About &amp; sources</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a> · <a href="/sitemap.xml">Sitemap</a></p></footer>${scripts}</body></html>`;
 const freshness = () => `<div class="freshness"><p class="checked">Last checked: <time datetime="${BUILT.toISOString()}">${checkedPT}</time></p><p class="small muted">Numbers last changed: <time datetime="${seed.meta.compiled}">${fmtDate(seed.meta.compiled)}</time></p></div>`;
 const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return u; } };
 const srcList = s => `<ul class="sources">${s.map(u => `<li><a href="${esc(u)}" rel="noopener nofollow" target="_blank">${esc(host(u))}</a> <span class="muted small">${esc(u.length > 70 ? u.slice(0, 70) + '…' : u)}</span></li>`).join('')}</ul>`;
@@ -100,7 +100,7 @@ ${sponsor}
 </main>` + foot('<script src="/vendor/leaflet.js" defer></script><script src="/vendor/chart.umd.min.js" defer></script><script src="/js/home.js" defer></script>'));
 
 // ---------- city pages ----------
-const pages = ['/', '/sightings.html', '/about.html', '/privacy.html'];
+const pages = ['/', '/sightings.html', '/about.html', '/privacy.html', '/terms.html'];
 for (const c of cities.filter(c => c.has_page)) {
   const st = STATUS[c.status];
   const tl = [];
@@ -167,7 +167,7 @@ fs.writeFileSync(path.join(out, 'privacy.html'), head({ title: 'Privacy | CabCou
 <ul>
 <li><strong>Host logs.</strong> The site is hosted on Cloudflare. A request can be recorded in Cloudflare access and security logs, including IP address, user agent, the URL, and the time. This repository cannot turn those logs off.</li>
 <li><strong>Network-error reporting.</strong> Cloudflare may add network-error reporting headers on responses. This site does not set those headers, and it cannot remove headers the host adds.</li>
-<li><strong>Web Analytics tag.</strong> Cloudflare Pages can insert a Cloudflare Web Analytics script on the live site. That script is not part of this repository. Responses include a Content Security Policy that allows scripts and network calls only back to this site, plus map images from OpenStreetMap. A browser that enforces that policy should refuse the analytics script. Turning the tag off entirely is a Cloudflare project setting, not a change in this repository.</li>
+<li><strong>Web Analytics tag.</strong> Cloudflare Pages can insert a Cloudflare Web Analytics script on the live site. That script is not part of this repository. Responses include a Content Security Policy that allows that script from <span class="muted">static.cloudflareinsights.com</span>, analytics reports back to this site or <span class="muted">cloudflareinsights.com</span>, and map images from OpenStreetMap. Other remote scripts, forms, and frames stay blocked. Turning the tag off entirely is a Cloudflare project setting, not a change in this repository.</li>
 <li><strong>Map images.</strong> The homepage map loads tiles from OpenStreetMap (<span class="muted">tile.openstreetmap.org</span>). Your IP address, the map area you view, and this site's address as the referrer are sent to OpenStreetMap so those images can be drawn. Links to sources, Beam42, YouTube, and OpenStreetMap load those sites only if you follow them. Page scripts and styles are files on this site.</li>
 </ul>
 <p>This page does not say that a visit creates no data. CabCount does not ask you to submit information. Hosting logs, map tiles, and a host-inserted analytics tag can still involve another party.</p>
@@ -176,6 +176,29 @@ fs.writeFileSync(path.join(out, 'privacy.html'), head({ title: 'Privacy | CabCou
 <p>CabCount is a general-audience informational site. It is not directed to children under 13, and it does not knowingly collect personal information from children under 13. If you believe we have received information from a child under 13, contact us using the contact below and we will delete it.</p></section>
 <section class="card"><h2>Contact</h2>
 <p>For privacy questions or requests, use the contact listed on the <a href="https://beam42.space/privacy" rel="noopener">Beam42 privacy page</a>. CabCount is made by Beam42.</p></section></main>` + foot());
+
+// ---------- terms ----------
+fs.writeFileSync(path.join(out, 'terms.html'), head({ title: 'Terms & Conditions | CabCount', desc: 'Terms for using CabCount, an informational Tesla Robotaxi tracker with no accounts or email collection.', url: '/terms.html' }) + `
+<main><section class="hero left"><h1>Terms &amp; Conditions</h1>
+<p class="lede">CabCount is an informational tracker of Tesla Robotaxi and Cybercab rollout details that are already public. Using the site means you accept these terms.</p></section>
+<section class="card"><h2>What this site is</h2>
+<p>CabCount publishes city statuses, estimated service areas, fleet registration counts, and source links. The pages are for general information. They are not Tesla communications, and they are not an offer of rides, vehicles, or other services.</p></section>
+<section class="card"><h2>No accounts or email collection</h2>
+<p>CabCount does not ask visitors for an email address, an account, a password, a sighting report, or other personal details. There is no signup, alert list, or contact form on this site. You can read the pages, move the map, and open a city without submitting information.</p></section>
+<section class="card"><h2>Accuracy</h2>
+<p>Fleet numbers are registrations, service areas are estimates, and statuses can lag public reports. Check the linked sources before relying on a figure. CabCount is not affiliated with Tesla, Inc.</p></section>
+<section class="card"><h2>Acceptable use</h2>
+<p>Use the site as a public information source. Do not attempt to disrupt the pages, scrape them in a way that harms availability, or present CabCount as an official Tesla product.</p></section>
+<section class="card"><h2>Privacy</h2>
+<p>Hosting logs, map tiles, and a host-inserted analytics tag are described on the <a href="/privacy.html">privacy page</a>.</p></section>
+<section class="card"><h2>Contact</h2>
+<p>Questions about these terms can go through the contact listed on the <a href="https://beam42.space/privacy" rel="noopener">Beam42 privacy page</a>. CabCount is made by Beam42.</p></section></main>` + foot());
+
+// ---------- 404 ----------
+fs.writeFileSync(path.join(out, '404.html'), head({ title: 'Page not found | CabCount', desc: 'That CabCount page does not exist. Return to the Robotaxi tracker homepage.', url: '/404.html', extraHead: '<meta name="robots" content="noindex">' }) + `
+<main><section class="hero left"><h1>Page not found</h1>
+<p class="lede">That address is not a CabCount page. The tracker homepage still has the map, city list, and latest public figures.</p>
+<p><a href="/">Back to CabCount</a></p></section></main>` + foot());
 
 // ---------- sitemap / robots ----------
 fs.writeFileSync(path.join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map(p => `  <url><loc>${SITE}${p}</loc><lastmod>${seed.meta.compiled}</lastmod></url>`).join('\n')}\n</urlset>\n`);

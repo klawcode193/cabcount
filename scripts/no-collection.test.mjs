@@ -36,7 +36,7 @@ const forbidden = [
   [/Get alerts/i, 'Get alerts call to action'],
   [/Get alerted/i, 'Get alerted call to action'],
   [/Notify me/i, 'notify-me submit button'],
-  [/cloudflareinsights/i, 'Cloudflare analytics script'],
+  [/static\.cloudflareinsights\.com\/beacon/i, 'Cloudflare analytics script'],
   [/data-cf-beacon/i, 'Cloudflare analytics beacon'],
   [/googletagmanager|google-analytics|gtag\(|plausible\.io|posthog|hotjar|facebook\.net|segment\.com|sentry\.io/i, 'third-party telemetry'],
   [/<form\b/i, 'form'],
@@ -122,17 +122,19 @@ test('tracker scripts do not transmit visitor input', () => {
 
 test('content security policy blocks remote scripts, forms, and frames', () => {
   const headers = fs.readFileSync(path.join(pub, '_headers'), 'utf8');
-  assert.match(headers, /Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'none'; script-src 'self'; connect-src 'self'; img-src 'self' data: https:\/\/\*\.tile\.openstreetmap\.org; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'/);
+  assert.match(headers, /Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'none'; script-src 'self' https:\/\/static\.cloudflareinsights\.com; connect-src 'self' https:\/\/cloudflareinsights\.com; img-src 'self' data: https:\/\/\*\.tile\.openstreetmap\.org; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'/);
   assert.doesNotMatch(headers, /Content-Security-Policy-Report-Only/);
-  assert.match(headers, /script-src 'self'/);
-  assert.match(headers, /connect-src 'self'/);
+  assert.match(headers, /script-src 'self' https:\/\/static\.cloudflareinsights\.com/);
+  assert.match(headers, /connect-src 'self' https:\/\/cloudflareinsights\.com/);
   assert.match(headers, /form-action 'none'/);
   assert.match(headers, /frame-src 'none'/);
   assert.match(headers, /frame-ancestors 'none'/);
   assert.match(headers, /object-src 'none'/);
   assert.match(headers, /style-src 'self' 'unsafe-inline'/);
   assert.match(headers, /https:\/\/\*\.tile\.openstreetmap\.org/);
-  assert.doesNotMatch(headers, /unsafe-eval|cloudflareinsights/);
+  assert.doesNotMatch(headers, /unsafe-eval|unsafe-inline(?!')/);
+  assert.doesNotMatch(headers, /script-src[^;]*\*/);
+  assert.doesNotMatch(headers, /default-src 'self' https:/);
 });
 
 test('site-wide security headers harden transport, framing, and browser features', () => {
@@ -168,13 +170,68 @@ test('sitemap lists every page and no collection endpoint is a page', () => {
   assert.ok(locs.includes('https://cabcount.app/sightings.html'));
   assert.ok(locs.includes('https://cabcount.app/about.html'));
   assert.ok(locs.includes('https://cabcount.app/'));
+  assert.ok(locs.includes('https://cabcount.app/terms.html'));
   const fromFiles = htmlFiles.map(file => {
     const rel = path.relative(pub, file).split(path.sep).join('/');
     return rel === 'index.html' ? 'https://cabcount.app/' : `https://cabcount.app/${rel}`;
-  });
+  }).filter(loc => loc !== 'https://cabcount.app/404.html');
   assert.deepEqual([...locs].sort(), [...fromFiles].sort());
   assert.equal(fs.existsSync(path.join(pub, 'newsletter')), false);
   const sightings = fs.readFileSync(path.join(pub, 'sightings.html'), 'utf8');
   assert.match(sightings, /does not accept photos, locations, or other submissions/);
   assert.doesNotMatch(sightings, /tally|Submit a sighting|reviewed by a human/i);
+});
+
+function relLum(hex) {
+  const n = hex.replace('#', '');
+  const chan = i => {
+    const c = parseInt(n.slice(i, i + 2), 16) / 255;
+    return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+  };
+  return 0.2126 * chan(0) + 0.7152 * chan(2) + 0.0722 * chan(4);
+}
+
+function contrastRatio(fg, bg) {
+  const [hi, lo] = [relLum(fg), relLum(bg)].sort((a, b) => b - a);
+  return (hi + 0.05) / (lo + 0.05);
+}
+
+test('missing routes have a branded 404 page with a home link', () => {
+  const notFound = fs.readFileSync(path.join(pub, '404.html'), 'utf8');
+  assert.match(notFound, /<h1>Page not found<\/h1>/);
+  assert.match(notFound, /<a href="\/">/);
+  assert.match(notFound, /CabCount/);
+  assert.doesNotMatch(notFound, /Is Robotaxi coming to/);
+  assert.match(notFound, /<a href="\/privacy\.html">Privacy<\/a>/);
+  assert.match(notFound, /<a href="\/terms\.html">Terms<\/a>/);
+});
+
+test('terms page is informational and linked from the footer', () => {
+  const terms = fs.readFileSync(path.join(pub, 'terms.html'), 'utf8');
+  assert.match(terms, /<title>Terms &amp; Conditions \| CabCount<\/title>/);
+  assert.match(terms, /informational/i);
+  assert.match(terms, /does not (ask|collect).{0,80}(email|account)/i);
+  assert.doesNotMatch(terms, /<form\b|<input\b|mailto:|Get alert/i);
+  for (const file of htmlFiles) {
+    const html = fs.readFileSync(file, 'utf8');
+    assert.match(html, /<a href="\/privacy\.html">Privacy<\/a> · <a href="\/terms\.html">Terms<\/a>/, path.relative(root, file));
+  }
+});
+
+test('privacy copy matches the analytics CSP allowance', () => {
+  const privacy = fs.readFileSync(path.join(pub, 'privacy.html'), 'utf8');
+  assert.match(privacy, /static\.cloudflareinsights\.com/);
+  assert.match(privacy, /cloudflareinsights\.com/);
+  assert.doesNotMatch(privacy, /should refuse the analytics script/);
+});
+
+test('WCAG AA contrast holds for attribution links and Testing / Sightings labels', () => {
+  const css = fs.readFileSync(path.join(pub, 'css/style.css'), 'utf8');
+  const attr = css.match(/\.leaflet-control-attribution a\{[^}]*color:\s*(#[0-9a-fA-F]{6})/);
+  assert.ok(attr, 'attribution link color override missing');
+  assert.ok(contrastRatio(attr[1], '#ffffff') >= 4.5, `attribution ${attr[1]} on white is ${contrastRatio(attr[1], '#ffffff').toFixed(2)}`);
+  const cities = JSON.parse(fs.readFileSync(path.join(pub, 'data/cities.json'), 'utf8'));
+  const testing = cities.statuses.testing_sightings.color;
+  assert.ok(contrastRatio(testing, '#121826') >= 4.5, `Testing / Sightings ${testing} on card is ${contrastRatio(testing, '#121826').toFixed(2)}`);
+  assert.ok(contrastRatio(testing, '#0b0f17') >= 4.5, `Testing / Sightings ${testing} on body is ${contrastRatio(testing, '#0b0f17').toFixed(2)}`);
 });
